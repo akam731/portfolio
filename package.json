@@ -1,0 +1,17 @@
+{
+  "name": "three-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio 3D low-poly avec Three.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.158.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

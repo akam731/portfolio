@@ -1,0 +1,158 @@
+{
+  "systems": [
+    {
+      "id": "projects",
+      "name": "Projets",
+      "color": "#5aa9ff",
+      "planets": [
+        {
+          "id": "jo-tickets",
+          "label": "Billetterie JO",
+          "radius": 0.55,
+          "orbit": 6.0,
+          "tech": ["Django", "PostgreSQL", "Tailwind CSS", "Python"],
+          "role": "Full-stack",
+          "date": "2025",
+          "desc": "Système de réservation de billets pour les Jeux Olympiques avec gestion des clés d'accès, génération de QR codes et système de scan. Interface moderne et responsive avec authentification sécurisée.",
+          "links": {
+            "github": "https://github.com/username/jo-tickets",
+            "demo": "https://jo-tickets-demo.vercel.app"
+          }
+        },
+        {
+          "id": "url-shortener",
+          "label": "URL Shortener",
+          "radius": 0.45,
+          "orbit": 7.5,
+          "tech": ["Python", "Flask", "SQLite", "Bootstrap"],
+          "role": "Back-end",
+          "date": "2024",
+          "desc": "Raccourcisseur d'URL avec statistiques détaillées, API REST et interface d'administration. Système de tracking des clics et analytics en temps réel.",
+          "links": {
+            "github": "https://github.com/username/url-shortener"
+          }
+        },
+        {
+          "id": "weather-app",
+          "label": "Weather App",
+          "radius": 0.5,
+          "orbit": 5.5,
+          "tech": ["React", "TypeScript", "OpenWeather API", "Styled Components"],
+          "role": "Front-end",
+          "date": "2024",
+          "desc": "Application météo moderne avec prévisions 7 jours, géolocalisation et thème sombre/clair. Interface intuitive avec animations fluides et données en temps réel.",
+          "links": {
+            "github": "https://github.com/username/weather-app",
+            "demo": "https://weather-app-demo.netlify.app"
+          }
+        },
+        {
+          "id": "task-manager",
+          "label": "Task Manager",
+          "radius": 0.6,
+          "orbit": 8.0,
+          "tech": ["Vue.js", "Node.js", "MongoDB", "Socket.io"],
+          "role": "Full-stack",
+          "date": "2023",
+          "desc": "Gestionnaire de tâches collaboratif en temps réel avec drag & drop, notifications push et système de commentaires. Architecture microservices avec API GraphQL.",
+          "links": {
+            "github": "https://github.com/username/task-manager",
+            "demo": "https://task-manager-demo.herokuapp.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "name": "Entreprises",
+      "color": "#ff9b42",
+      "planets": [
+        {
+          "id": "acme-dev",
+          "label": "ACME – Dev Web",
+          "radius": 0.6,
+          "orbit": 5.5,
+          "tech": ["PHP", "Laravel", "MySQL", "Vue.js"],
+          "role": "Développeur Web",
+          "date": "2023–2024",
+          "desc": "Développement d'applications e-commerce et optimisation des performances. Gestion de l'architecture backend et intégration d'APIs tierces. Amélioration de 40% des temps de chargement.",
+          "links": {
+            "site": "https://acme-corp.com"
+          }
+        },
+        {
+          "id": "tech-startup",
+          "label": "TechStart – Lead Dev",
+          "radius": 0.7,
+          "orbit": 6.5,
+          "tech": ["React", "Node.js", "PostgreSQL", "AWS"],
+          "role": "Lead Développeur",
+          "date": "2022–2023",
+          "desc": "Direction technique d'une équipe de 5 développeurs. Architecture de solutions cloud-native et mise en place de CI/CD. Croissance de l'équipe de 200% en 1 an.",
+          "links": {
+            "site": "https://techstart.io"
+          }
+        },
+        {
+          "id": "freelance",
+          "label": "Freelance",
+          "radius": 0.5,
+          "orbit": 4.5,
+          "tech": ["JavaScript", "Python", "Docker", "Kubernetes"],
+          "role": "Développeur Indépendant",
+          "date": "2021–2022",
+          "desc": "Prestations de développement web pour diverses entreprises. Spécialisation en applications full-stack et DevOps. Plus de 20 projets livrés avec succès.",
+          "links": {
+            "site": "https://mon-portfolio-freelance.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "name": "Écoles",
+      "color": "#38d39f",
+      "planets": [
+        {
+          "id": "studi",
+          "label": "STUDI – Développement",
+          "radius": 0.5,
+          "orbit": 4.5,
+          "tech": ["Python", "JavaScript", "React", "Django"],
+          "role": "Étudiant",
+          "date": "2024–2025",
+          "desc": "Formation intensive en développement web full-stack. Projets certifiants et mise en pratique des technologies modernes. Spécialisation en architecture d'applications.",
+          "links": {
+            "certif": "https://studi.com/certificat-developpement"
+          }
+        },
+        {
+          "id": "openclassrooms",
+          "label": "OpenClassrooms – Web Dev",
+          "radius": 0.6,
+          "orbit": 5.0,
+          "tech": ["HTML", "CSS", "JavaScript", "Node.js"],
+          "role": "Étudiant",
+          "date": "2023–2024",
+          "desc": "Parcours de formation en développement web avec mentorat personnalisé. Projets pratiques et portfolio professionnel. Certification reconnue par l'État.",
+          "links": {
+            "certif": "https://openclassrooms.com/certificat-web-dev"
+          }
+        },
+        {
+          "id": "university",
+          "label": "Université – Informatique",
+          "radius": 0.7,
+          "orbit": 6.0,
+          "tech": ["C++", "Java", "Algorithms", "Data Structures"],
+          "role": "Étudiant",
+          "date": "2020–2023",
+          "desc": "Licence en informatique avec spécialisation en algorithmique et structures de données. Projets de recherche en intelligence artificielle et machine learning.",
+          "links": {
+            "certif": "https://university.edu/diplome-informatique"
+          }
+        }
+      ]
+    }
+  ]
+}
