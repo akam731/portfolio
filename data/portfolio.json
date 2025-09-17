@@ -8,7 +8,7 @@
         {
           "id": "jo-tickets",
           "label": "Billetterie JO",
-          "radius": 0.55,
+          "radius": 0.65,
           "orbit": 6.0,
           "tech": ["Django", "PostgreSQL", "Tailwind CSS", "Python"],
           "role": "Full-stack",
@@ -35,7 +35,7 @@
         {
           "id": "weather-app",
           "label": "Weather App",
-          "radius": 0.5,
+          "radius": 0.6,
           "orbit": 5.5,
           "tech": ["React", "TypeScript", "OpenWeather API", "Styled Components"],
           "role": "Front-end",
@@ -49,7 +49,7 @@
         {
           "id": "task-manager",
           "label": "Task Manager",
-          "radius": 0.6,
+          "radius": 0.7,
           "orbit": 8.0,
           "tech": ["Vue.js", "Node.js", "MongoDB", "Socket.io"],
           "role": "Full-stack",
@@ -70,7 +70,7 @@
         {
           "id": "acme-dev",
           "label": "ACME – Dev Web",
-          "radius": 0.6,
+          "radius": 0.8,
           "orbit": 5.5,
           "tech": ["PHP", "Laravel", "MySQL", "Vue.js"],
           "role": "Développeur Web",
@@ -83,7 +83,7 @@
         {
           "id": "tech-startup",
           "label": "TechStart – Lead Dev",
-          "radius": 0.7,
+          "radius": 0.9,
           "orbit": 6.5,
           "tech": ["React", "Node.js", "PostgreSQL", "AWS"],
           "role": "Lead Développeur",
@@ -96,7 +96,7 @@
         {
           "id": "freelance",
           "label": "Freelance",
-          "radius": 0.5,
+          "radius": 0.6,
           "orbit": 4.5,
           "tech": ["JavaScript", "Python", "Docker", "Kubernetes"],
           "role": "Développeur Indépendant",
@@ -116,7 +116,7 @@
         {
           "id": "studi",
           "label": "STUDI – Développement",
-          "radius": 0.5,
+          "radius": 0.7,
           "orbit": 4.5,
           "tech": ["Python", "JavaScript", "React", "Django"],
           "role": "Étudiant",
@@ -129,7 +129,7 @@
         {
           "id": "openclassrooms",
           "label": "OpenClassrooms – Web Dev",
-          "radius": 0.6,
+          "radius": 0.8,
           "orbit": 5.0,
           "tech": ["HTML", "CSS", "JavaScript", "Node.js"],
           "role": "Étudiant",
@@ -142,7 +142,7 @@
         {
           "id": "university",
           "label": "Université – Informatique",
-          "radius": 0.7,
+          "radius": 0.9,
           "orbit": 6.0,
           "tech": ["C++", "Java", "Algorithms", "Data Structures"],
           "role": "Étudiant",

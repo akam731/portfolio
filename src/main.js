@@ -382,8 +382,17 @@ class PortfolioApp {
         const systemPosition = SETTINGS.GALAXY.STAR_POSITIONS[systemData.id];
         if (!systemPosition) return new THREE.Vector3();
         
-        // Calculer la position de la planète sur son orbite
-        const angle = Math.random() * Math.PI * 2; // Angle aléatoire pour l'exemple
+        // Trouver la planète dans la galaxie pour obtenir sa position réelle
+        const planetInfo = this.managers.galaxy.getPlanetById(planetData.id);
+        if (planetInfo && planetInfo.mesh) {
+            // Obtenir la position mondiale de la planète
+            const worldPosition = new THREE.Vector3();
+            planetInfo.mesh.getWorldPosition(worldPosition);
+            return worldPosition;
+        }
+        
+        // Fallback : calculer la position approximative
+        const angle = Math.random() * Math.PI * 2;
         const x = systemPosition.x + Math.cos(angle) * planetData.orbit;
         const z = systemPosition.z + Math.sin(angle) * planetData.orbit;
         
