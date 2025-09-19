@@ -1,17 +1,15 @@
 import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
 
+// https://vitejs.dev/config/
 export default defineConfig({
+  plugins: [react()],
   server: {
     port: 3000,
     open: true
   },
   build: {
     outDir: 'dist',
-    assetsDir: 'assets',
     sourcemap: true
-  },
-  define: {
-    // Permet l'utilisation de process.env dans le code client
-    'process.env': {}
   }
 })

@@ -1,0 +1,172 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Styles de base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+/* Styles pour les boutons focus */
+button:focus-visible {
+  outline: 2px solid #4A90E2;
+  outline-offset: 2px;
+}
+
+/* Styles pour les inputs focus */
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #FF6B35;
+  outline-offset: 2px;
+}
+
+/* Animation de chargement */
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Styles pour les transitions */
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Styles pour les dégradés personnalisés */
+.bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops));
+}
+
+.bg-gradient-to-b {
+  background-image: linear-gradient(to bottom, var(--tw-gradient-stops));
+}
+
+/* Styles pour les ombres personnalisées */
+.shadow-lg {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.shadow-2xl {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+/* Styles pour les bordures arrondies */
+.rounded-xl {
+  border-radius: 0.75rem;
+}
+
+.rounded-3xl {
+  border-radius: 1.5rem;
+}
+
+/* Styles pour les couleurs personnalisées */
+.text-nba-orange {
+  color: #FF6B35;
+}
+
+.text-nba-bordeaux {
+  color: #8B1538;
+}
+
+.bg-nba-orange {
+  background-color: #FF6B35;
+}
+
+.bg-nba-bordeaux {
+  background-color: #8B1538;
+}
+
+.bg-court-honey {
+  background-color: #D4A574;
+}
+
+.bg-wall-cream {
+  background-color: #F5F1E8;
+}
+
+.bg-accent-blue {
+  background-color: #4A90E2;
+}
+
+.bg-accent-green {
+  background-color: #7ED321;
+}
+
+/* Styles pour les focus rings */
+.focus\:ring-4:focus {
+  box-shadow: 0 0 0 4px rgba(74, 144, 226, 0.5);
+}
+
+.focus\:ring-nba-orange\/50:focus {
+  box-shadow: 0 0 0 4px rgba(255, 107, 53, 0.5);
+}
+
+.focus\:ring-nba-bordeaux\/50:focus {
+  box-shadow: 0 0 0 4px rgba(139, 21, 56, 0.5);
+}
+
+.focus\:ring-accent-green\/50:focus {
+  box-shadow: 0 0 0 4px rgba(126, 211, 33, 0.5);
+}
+
+.focus\:ring-gray-600\/50:focus {
+  box-shadow: 0 0 0 4px rgba(75, 85, 99, 0.5);
+}
+
+/* Styles pour les transitions de couleurs */
+.transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Styles pour les animations de scale */
+.hover\:scale-105:hover {
+  transform: scale(1.05);
+}
+
+.hover\:scale-110:hover {
+  transform: scale(1.1);
+}
+
+/* Styles pour les dégradés de texte */
+.bg-clip-text {
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.text-transparent {
+  color: transparent;
+}
+
+/* Styles pour les backdrop blur */
+.backdrop-blur-sm {
+  backdrop-filter: blur(4px);
+}
+
+/* Styles pour les ombres de texte */
+.drop-shadow-lg {
+  filter: drop-shadow(0 10px 8px rgba(0, 0, 0, 0.04)) drop-shadow(0 4px 3px rgba(0, 0, 0, 0.1));
+}

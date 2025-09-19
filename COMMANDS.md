@@ -3,83 +3,66 @@
 ## Développement
 
 ```bash
-# Installer les dépendances
+# Installation des dépendances
 npm install
 
-# Démarrer le serveur de développement
+# Lancement du serveur de développement
 npm run dev
 
 # Build de production
 npm run build
 
-# Prévisualiser le build
+# Aperçu du build
 npm run preview
-```
 
-## Débogage
-
-```bash
-# Vérifier les erreurs de linting
+# Linting
 npm run lint
-
-# Vérifier les types TypeScript (si configuré)
-npm run type-check
-
-# Analyser le bundle
-npm run analyze
-```
-
-## Tests
-
-```bash
-# Lancer les tests
-npm test
-
-# Tests en mode watch
-npm run test:watch
-
-# Couverture de code
-npm run test:coverage
 ```
 
 ## Déploiement
 
+### Vercel
 ```bash
-# Build pour production
 npm run build
-
-# Déployer sur Vercel
-vercel --prod
-
-# Déployer sur Netlify
-netlify deploy --prod --dir=dist
+# Déployez le dossier 'dist' sur Vercel
 ```
 
-## Maintenance
-
+### Netlify
 ```bash
-# Mettre à jour les dépendances
-npm update
-
-# Vérifier les vulnérabilités
-npm audit
-
-# Corriger les vulnérabilités
-npm audit fix
-
-# Nettoyer le cache
-npm cache clean --force
+npm run build
+# Déployez le dossier 'dist' sur Netlify
 ```
 
-## Développement avancé
+## Personnalisation
 
-```bash
-# Mode debug avec logs détaillés
-DEBUG=true npm run dev
+### Remplacer les données
+1. Éditez `src/data/content.ts`
+2. Modifiez les expériences et formations
+3. Ajoutez vos vrais liens et images
 
-# Build avec analyse de bundle
-ANALYZE=true npm run build
+### Changer les couleurs
+1. Éditez `src/three/Materials.ts`
+2. Modifiez la palette de couleurs
+3. Ajustez les matériaux 3D
 
-# Tests avec coverage
-COVERAGE=true npm test
-```
+### Ajouter des sons
+1. Placez vos fichiers audio dans `public/audio/`
+2. Mettez à jour `src/audio/sounds.ts`
+3. Testez les sons dans l'application
+
+## Debug
+
+### Problèmes de performance
+- Réduisez la qualité des textures
+- Diminuez le nombre de polygones
+- Optimisez les animations
+
+### Problèmes de navigation
+- Vérifiez la configuration de l'état
+- Testez les boutons de navigation
+- Vérifiez les transitions
+
+### Problèmes audio
+- Vérifiez que les fichiers audio existent
+- Testez les sons dans la console
+- Vérifiez la configuration Howler.js
